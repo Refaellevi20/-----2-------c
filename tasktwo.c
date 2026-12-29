@@ -174,7 +174,7 @@ int sortRemoveDup(int ar[], int n)
             write_idx++; // קידום אינדקס הכתיבה  
         }
     }
-    return write_idx; //יתר 
+    return write_idx; //יתר  
 }
 //!
 /* פונקציית עזר להדפסת מערך */
